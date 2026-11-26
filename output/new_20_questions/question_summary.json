@@ -1,0 +1,56 @@
+[
+  {
+    "pdf": "hdfc_bank_ar_2024.pdf",
+    "company": "HDFC Bank",
+    "questions": 20,
+    "correct": 8,
+    "refused": 12,
+    "review": 0,
+    "median_seconds": 0.585
+  },
+  {
+    "pdf": "infosys_ar_2024.pdf",
+    "company": "Infosys",
+    "questions": 20,
+    "correct": 17,
+    "refused": 2,
+    "review": 1,
+    "median_seconds": 0.308
+  },
+  {
+    "pdf": "tcs_ar_2024.pdf",
+    "company": "TCS",
+    "questions": 20,
+    "correct": 13,
+    "refused": 4,
+    "review": 3,
+    "median_seconds": 0.956
+  },
+  {
+    "pdf": "wipro_ar_2024.pdf",
+    "company": "Wipro",
+    "questions": 20,
+    "correct": 0,
+    "refused": 20,
+    "review": 0,
+    "median_seconds": 0.378
+  },
+  {
+    "pdf": "hcltech_ar_2024.pdf",
+    "company": "HCLTech",
+    "questions": 20,
+    "correct": 15,
+    "refused": 5,
+    "review": 0,
+    "median_seconds": 2.154
+  },
+  {
+    "pdf": "novatech_annual_report_fy2024.pdf",
+    "company": "NovaTech",
+    "questions": 20,
+    "correct": 13,
+    "refused": 7,
+    "review": 0,
+    "median_seconds": 0.01
+  }
+]

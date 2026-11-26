@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-10-09T07:11:26.678494+00:00",
+  "regression_tests_passed": 95,
+  "ui_checks": [
+    "startup",
+    "example selection",
+    "verified answer",
+    "unsupported question refusal",
+    "seven reference reports",
+    "reference search",
+    "confirmed filter",
+    "original PDF page rendering"
+  ],
+  "question_outcomes": {
+    "PASS": 93,
+    "REFUSED": 32,
+    "REVIEW": 15
+  },
+  "archive_reports": 7,
+  "archive_cells": 64768,
+  "archive_pages": 2523,
+  "source_hashes_match": true,
+  "sqlite_integrity": "ok",
+  "zip_integrity": "ok",
+  "limitations": "32 questions refused; 15 need review for units, labels or reference pages. Extracted data is not independent ground truth. Original PDFs remain the reference."
+}

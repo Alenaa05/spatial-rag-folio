@@ -1,0 +1,36 @@
+NEW QUESTIONS AUDIT
+
+120 new questions: 20 for each of six unique PDFs.
+Questions contain no PDF page hints. Source pages appear only in the answer-key/evidence files.
+Expected values were transcribed from source tables before running the questions.
+No question repeats a source row/value/page combination from the previous 90-question set.
+
+Strict passes: 66; refusals: 50; review flags: 4.
+Refusals are coverage failures, not correct answers. Review flags are not counted as passes.
+The app's active index was not changed. Each PDF was queried using its own existing audit index.
+
+PER REPORT
+HDFC Bank: 8 passed, 12 refused, 0 need review.
+Infosys: 17 passed, 2 refused, 1 need review.
+TCS: 13 passed, 4 refused, 3 need review.
+Wipro: 0 passed, 20 refused, 0 need review.
+HCLTech: 15 passed, 5 refused, 0 need review.
+NovaTech: 13 passed, 7 refused, 0 need review.
+
+REVIEW FLAGS
+infosys_ar_2024-08: unit, reference page. Expected value: 27,521; returned cell: 27,521.
+tcs_ar_2024-09: reference page. Expected value: 42,147; returned cell: 42,147.
+tcs_ar_2024-12: unit, reference page. Expected value: 140,131; returned cell: 140,131.
+tcs_ar_2024-19: unit. Expected value: 2.5; returned cell: 2.5.
+
+FILES
+all_120_questions.txt: questions only, grouped by company.
+*_questions.txt: one questions-only file per PDF.
+checked_results.html: readable results with separate evidence details.
+questions.json: question set and reference answer keys.
+question_results.json: every actual app result and individual check.
+question_summary.json: per-report totals.
+
+REPRODUCE
+python code/new_question_audit.py
+Requires the existing output/full_audit/indexes for all six PDFs.

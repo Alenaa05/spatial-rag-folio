@@ -1,0 +1,98 @@
+[
+  {
+    "q": "What was revenue from Cloud Services in FY2024?",
+    "gold": "15320",
+    "gold_page": 2,
+    "gold_table_title": "Revenue by Segment"
+  },
+  {
+    "q": "What was revenue from Cloud Services in FY2023?",
+    "gold": "12450",
+    "gold_page": 2,
+    "gold_table_title": "Revenue by Segment"
+  },
+  {
+    "q": "What was revenue from North America in FY2024?",
+    "gold": "13610",
+    "gold_page": 2,
+    "gold_table_title": "Revenue by Geography"
+  },
+  {
+    "q": "What was revenue from Europe in FY2023?",
+    "gold": "7940",
+    "gold_page": 2,
+    "gold_table_title": "Revenue by Geography"
+  },
+  {
+    "q": "What was revenue from Industrial Automation in FY2024?",
+    "gold": "9940",
+    "gold_page": 2,
+    "gold_table_title": "Revenue by Segment"
+  },
+  {
+    "q": "What was revenue from Asia Pacific in FY2024?",
+    "gold": "7250",
+    "gold_page": 2,
+    "gold_table_title": "Revenue by Geography"
+  },
+  {
+    "q": "What was operating income in FY2024?",
+    "gold": "8120",
+    "gold_page": 3,
+    "gold_table_title": "Consolidated Income Statement"
+  },
+  {
+    "q": "What was net profit in FY2023?",
+    "gold": "4980",
+    "gold_page": 3,
+    "gold_table_title": "Consolidated Income Statement"
+  },
+  {
+    "q": "How many engineering employees were there in FY2024?",
+    "gold": "20150",
+    "gold_page": 3,
+    "gold_table_title": "Employee Headcount"
+  },
+  {
+    "q": "What was the total employee headcount in FY2024?",
+    "gold": "31600",
+    "gold_page": 3,
+    "gold_table_title": "Employee Headcount"
+  },
+  {
+    "q": "What was total debt in FY2024?",
+    "gold": "4250",
+    "gold_page": 4,
+    "gold_table_title": "Debt Schedule"
+  },
+  {
+    "q": "What were term loans in FY2023?",
+    "gold": "3600",
+    "gold_page": 4,
+    "gold_table_title": "Debt Schedule"
+  },
+  {
+    "q": "What was Q3 revenue in FY2024?",
+    "gold": "7690",
+    "gold_page": 6,
+    "gold_table_title": "Quarterly Revenue Detail"
+  },
+  {
+    "q": "What was Q4 revenue in FY2023?",
+    "gold": "7110",
+    "gold_page": 6,
+    "gold_table_title": "Quarterly Revenue Detail"
+  },
+  {
+    "q": "What was R&D spend for Cloud Services in FY2024?",
+    "gold": "1610",
+    "gold_page": 6,
+    "gold_table_title": "R&D Spend"
+  },
+  {
+    "q": "What was R&D spend for Industrial Automation in FY2024?",
+    "gold": "1020",
+    "gold_page": 6,
+    "gold_table_title": "R&D Spend"
+  }
+]

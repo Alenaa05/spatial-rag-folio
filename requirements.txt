@@ -1,0 +1,13 @@
+faiss-cpu
+numpy
+pandas
+pdfplumber
+pillow
+psutil
+pymupdf
+pypdf
+pytest
+reportlab
+requests
+scikit-learn
+streamlit

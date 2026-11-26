@@ -1,0 +1,65 @@
+[
+  {
+    "pdf": "hdfc_bank_ar_2024.pdf",
+    "company": "HDFC Bank",
+    "questions": 20,
+    "correct": 6,
+    "refused": 14,
+    "review": 0,
+    "median_seconds": 0.601
+  },
+  {
+    "pdf": "infosys_ar_2024.pdf",
+    "company": "Infosys",
+    "questions": 20,
+    "correct": 16,
+    "refused": 1,
+    "review": 3,
+    "median_seconds": 0.278
+  },
+  {
+    "pdf": "tcs_ar_2024.pdf",
+    "company": "TCS",
+    "questions": 20,
+    "correct": 6,
+    "refused": 5,
+    "review": 9,
+    "median_seconds": 0.938
+  },
+  {
+    "pdf": "wipro_ar_2024.pdf",
+    "company": "Wipro",
+    "questions": 20,
+    "correct": 18,
+    "refused": 0,
+    "review": 2,
+    "median_seconds": 0.591
+  },
+  {
+    "pdf": "hcltech_ar_2024.pdf",
+    "company": "HCLTech",
+    "questions": 20,
+    "correct": 14,
+    "refused": 5,
+    "review": 1,
+    "median_seconds": 1.946
+  },
+  {
+    "pdf": "novatech_annual_report_fy2024.pdf",
+    "company": "NovaTech",
+    "questions": 20,
+    "correct": 13,
+    "refused": 7,
+    "review": 0,
+    "median_seconds": 0.009
+  },
+  {
+    "pdf": "AEL FY26.pdf",
+    "company": "Adani Enterprises (AEL)",
+    "questions": 20,
+    "correct": 20,
+    "refused": 0,
+    "review": 0,
+    "median_seconds": 1.494
+  }
+]

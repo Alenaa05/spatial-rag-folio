@@ -1,0 +1,137 @@
+HDFC Bank
+
+1. What were HDFC Bank's deposits and borrowings in FY2023?
+2. What was HDFC Bank's advances in FY2023?
+3. What was HDFC Bank's total income in FY2023?
+4. What was HDFC Bank's profit before depreciation and tax in FY2023?
+5. What was HDFC Bank's profit after tax in FY2023?
+6. What was HDFC Bank's profit brought forward in FY2023?
+7. What was HDFC Bank's total profit available for appropriation in FY2023?
+8. What was HDFC Bank's transfer to statutory reserve in FY2023?
+9. What was HDFC Bank's transfer to general reserve in FY2023?
+10. What was HDFC Bank's balance carried over to balance sheet in FY2023?
+11. In INR thousand, what was HDFC Bank's standalone capital as at March 31, 2024?
+12. In INR thousand, what were HDFC Bank's standalone employees stock options outstanding as at March 31, 2024?
+13. In INR thousand, what were HDFC Bank's standalone reserves and surplus as at March 31, 2024?
+14. In INR thousand, what were HDFC Bank's standalone deposits as at March 31, 2024?
+15. In INR thousand, what were HDFC Bank's standalone borrowings as at March 31, 2024?
+16. In INR thousand, what was HDFC Bank's standalone other liabilities and provisions as at March 31, 2024?
+17. In INR thousand, what was HDFC Bank's standalone cash and balances with Reserve Bank of India as at March 31, 2024?
+18. In INR thousand, what were HDFC Bank's standalone balances with banks and money at call and short notice as at March 31, 2024?
+19. In INR thousand, what were HDFC Bank's standalone fixed assets as at March 31, 2024?
+20. In INR thousand, what was HDFC Bank's standalone bills for collection as at March 31, 2024?
+
+Infosys
+
+1. What were Infosys's standalone selling and marketing expenses in FY2024?
+2. What were Infosys's standalone general and administration expenses in FY2024?
+3. What was Infosys's standalone interest expense in FY2024?
+4. What was Infosys's standalone other income, net in FY2024?
+5. What was Infosys's standalone profit before tax in FY2024?
+6. What was Infosys's standalone current tax in FY2024?
+7. What was Infosys's standalone deferred tax in FY2024?
+8. What was Infosys's standalone total comprehensive income for the year in FY2024?
+9. What was Infosys's consolidated other income, net in FY2024?
+10. What was Infosys's consolidated cost of technical sub-contractors in FY2024?
+11. What were Infosys's consolidated travel expenses in FY2024?
+12. What was Infosys's consolidated cost of software packages and others in FY2024?
+13. What were Infosys's consolidated communication expenses in FY2024?
+14. What were Infosys's consolidated consultancy and professional charges in FY2024?
+15. What were Infosys's consolidated depreciation and amortization expenses in FY2024?
+16. What was Infosys's consolidated finance cost in FY2024?
+17. What were Infosys's consolidated other expenses in FY2024?
+18. What were Infosys's consolidated total expenses in FY2024?
+19. What was Infosys's consolidated profit before tax in FY2024?
+20. What was Infosys's consolidated total comprehensive income for the year in FY2024?
+
+TCS
+
+1. What was TCS's total revenue from operations in FY2023?
+2. What was TCS's Americas revenue in FY2023?
+3. What was TCS's Europe revenue in FY2023?
+4. What was TCS's India revenue in FY2023?
+5. What was TCS's other operating cost in FY2023?
+6. What was TCS's total cost (excluding interest & depreciation) in FY2023?
+7. What was TCS's EBIT in FY2023?
+8. What was TCS's profit before tax in FY2023?
+9. What was TCS's profit after tax attributable to shareholders of the company in FY2023?
+10. What were TCS's reserves and surplus in FY2023?
+11. What was TCS's reported revenue from other geographic segments in FY2024?
+12. What was TCS's reported employee cost in FY2024?
+13. What was TCS's reported equity share capital in FY2024?
+14. What were TCS's reported reserves and surplus in FY2024?
+15. What was TCS's reported gross block of property, plant and equipment in FY2024?
+16. What were TCS's reported total investments in FY2024?
+17. What were TCS's reported net current assets in FY2024?
+18. What was TCS's headcount (including subsidiaries) as on march 31st in FY2023?
+19. What was TCS's reported current ratio in FY2024?
+20. What was TCS's reported days sales outstanding (DSO) in US$ terms in FY2024?
+
+Wipro
+
+1. What was Wipro's standalone revenue from operations in FY2024?
+2. What was Wipro's standalone other income in FY2024?
+3. What was Wipro's standalone total income in FY2024?
+4. What were Wipro's standalone purchases of stock-in-trade in FY2024?
+5. What were Wipro's standalone changes in inventories of stock-in-trade in FY2024?
+6. What was Wipro's standalone employee benefits expense in FY2024?
+7. What were Wipro's standalone finance costs in FY2024?
+8. What was Wipro's standalone depreciation, amortisation and impairment expense in FY2024?
+9. What were Wipro's standalone sub-contracting and technical fees in FY2024?
+10. What were Wipro's standalone facility expenses in FY2024?
+11. What was Wipro's standalone software license expense for internal use in FY2024?
+12. What was Wipro's standalone travel in FY2024?
+13. What was Wipro's standalone communication in FY2024?
+14. What were Wipro's standalone legal and professional charges in FY2024?
+15. What was Wipro's standalone marketing and brand building in FY2024?
+16. What were Wipro's standalone other expenses in FY2024?
+17. What were Wipro's standalone total expenses in FY2024?
+18. What was Wipro's standalone profit before tax in FY2024?
+19. What was Wipro's standalone total tax expense in FY2024?
+20. What was Wipro's standalone profit for the year in FY2024?
+
+HCLTech
+
+1. What was HCLTech's consolidated purchase of stock-in-trade in FY2024?
+2. What were HCLTech's consolidated changes in inventories of stock-in-trade in FY2024?
+3. What were HCLTech's consolidated outsourcing costs in FY2024?
+4. What were HCLTech's consolidated finance costs in FY2024?
+5. What was HCLTech's consolidated depreciation and amortization expense in FY2024?
+6. What were HCLTech's consolidated other expenses in FY2024?
+7. What was HCLTech's consolidated current tax in FY2024?
+8. What was HCLTech's consolidated deferred tax charge (credit) in FY2024?
+9. What was HCLTech's consolidated total tax expense in FY2024?
+10. What was HCLTech's consolidated profit for the year in FY2024?
+11. What was HCLTech's consolidated revenue from operations in FY2023?
+12. What was HCLTech's consolidated other income in FY2023?
+13. What was HCLTech's consolidated total income in FY2023?
+14. What was HCLTech's consolidated purchase of stock-in-trade in FY2023?
+15. What was HCLTech's consolidated employee benefits expense in FY2023?
+16. What were HCLTech's consolidated outsourcing costs in FY2023?
+17. What were HCLTech's consolidated finance costs in FY2023?
+18. What were HCLTech's consolidated total expenses in FY2023?
+19. What was HCLTech's consolidated profit before tax in FY2023?
+20. What was HCLTech's consolidated profit after tax in FY2023?
+
+NovaTech
+
+1. What was NovaTech's Cloud Services revenue in FY2023?
+2. What was NovaTech's Industrial Automation revenue in FY2023?
+3. What was NovaTech's Consumer Devices revenue in FY2023?
+4. What was NovaTech's North America revenue in FY2023?
+5. What was NovaTech's Europe revenue in FY2024?
+6. What was NovaTech's Asia Pacific revenue in FY2024?
+7. What was NovaTech's Asia Pacific revenue in FY2023?
+8. What was NovaTech's operating expenses in FY2024?
+9. What was NovaTech's operating expenses in FY2023?
+10. What was NovaTech's operating income in FY2023?
+11. What was NovaTech's net profit in FY2024?
+12. How many employees did NovaTech have in Engineering in FY2023?
+13. How many employees did NovaTech have in Sales and Marketing in FY2024?
+14. How many employees did NovaTech have in Sales and Marketing in FY2023?
+15. How many employees did NovaTech have in Support Functions in FY2024?
+16. How many employees did NovaTech have in Support Functions in FY2023?
+17. What were NovaTech's term loans in FY2024?
+18. What were NovaTech's bonds in FY2024?
+19. What was NovaTech's Q2 revenue in FY2024?
+20. What was NovaTech's Q4 revenue in FY2024?

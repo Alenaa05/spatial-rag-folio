@@ -1,0 +1,13 @@
+faiss-cpu==1.15.0
+numpy==2.2.6
+pandas==2.3.3
+pdfplumber==0.11.10
+pillow==12.2.0
+psutil==7.2.2
+pymupdf==1.28.2
+pypdf==6.16.2
+pytest==9.1.1
+reportlab==5.0.1
+requests==2.33.1
+scikit-learn==1.7.2
+streamlit==1.63.0

@@ -1,0 +1,48 @@
+/* A quiet reading workspace. Native controls retain their accessible behavior. */
+.stApp { background: #faf9f6; color: #253b36; }
+.block-container { max-width: 1220px; padding: 2.8rem 3rem 3rem; }
+[data-testid="stHeader"] { background: #faf9f6; }
+[data-testid="stSidebar"] { background: #f0f1ed; border-right: 1px solid #dce2dc; }
+[data-testid="stSidebar"] > div:first-child { padding-top: 1.8rem; }
+h1, h2, h3 { color: #253b36; letter-spacing: -.035em; }
+h1 { font-size: 2.9rem !important; font-weight: 500 !important; line-height: 1.12 !important; }
+h2 { font-size: 1.5rem !important; font-weight: 500 !important; }
+h3 { font-size: 1.1rem !important; font-weight: 600 !important; }
+[data-testid="stSidebar"] h2 { font-size: 1.05rem !important; letter-spacing: -.015em; }
+[data-testid="stCaptionContainer"] { color: #66766e; line-height: 1.6; }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 650; letter-spacing: -.5px; margin-bottom: 4px; }
+.brand-mark { background: #253b36; color: #fff; border-radius: 9px; padding: 3px 10px; font-family: Georgia, serif; font-size: 24px; }
+.eyebrow { color: #698076; font-size: 11px; font-weight: 650; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 16px; }
+.intro { color: #6b7972; font-size: 16px; line-height: 1.65; max-width: 640px; margin: 2px 0 24px; }
+.report-strip { display: flex; align-items: center; justify-content: space-between; gap: 16px; border: 1px solid #dce2dc; background: #fff; border-radius: 12px; padding: 17px 20px; margin: 0 0 22px; }
+.report-name { font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+.report-label { color: #718077; font-size: 11px; margin-bottom: 4px; letter-spacing: .08em; text-transform: uppercase; }
+.status-pill { flex-shrink: 0; color: #236756; background: #e9f2eb; border-radius: 20px; padding: 5px 11px; font-size: 12px; }
+.status-pending { color: #86663a; background: #f6efdf; }
+[data-testid="stMetric"] { border-top: 1px solid #dce2dc; padding: 18px 0; }
+[data-testid="stMetricValue"] { font-size: 1.9rem; font-weight: 500; color: #253b36; }
+[data-testid="stMetricLabel"] { color: #6b7972; }
+[data-testid="stTabs"] [role="tablist"] { gap: 28px; border-bottom: 1px solid #dce2dc; margin-bottom: 24px; }
+[data-testid="stTabs"] [role="tab"] { padding: 12px 0; font-size: 14px; }
+[data-testid="stTabs"] [aria-selected="true"] { color: #237466; }
+[data-testid="stForm"] { background: #fff; border: 1px solid #dce2dc; border-radius: 14px; padding: 22px; }
+.stButton button, .stDownloadButton button, .stFormSubmitButton button { border-radius: 8px; min-height: 40px; font-weight: 500; }
+button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #94b6a7 !important; outline-offset: 3px; }
+[data-testid="stExpander"] { border-color: #dce2dc; border-radius: 10px; }
+.step { display: flex; gap: 14px; padding: 15px 0; border-bottom: 1px solid #dce2dc; color: #253b36; background: transparent; font-size: 14px; line-height: 1.6; }
+.step:last-child { border-bottom: none; }
+.step-num { color: #237466; font-family: Georgia, serif; font-size: 20px; min-width: 24px; }
+.step b { color: #253b36; }
+.empty-state { text-align: center; padding: 38px 24px; border: 1px dashed #ccd6cc; border-radius: 12px; margin-top: 22px; color: #6b7972; }
+.empty-state strong { display: block; font-family: Georgia, serif; color: #415b50; font-size: 23px; font-weight: 400; margin-bottom: 8px; }
+.answer-card { background: #edf4ee; border: 1px solid #cadfcf; border-radius: 12px; padding: 24px; margin: 22px 0 16px; }
+.answer-label { color: #237466; font-size: 11px; letter-spacing: .1em; font-weight: 600; text-transform: uppercase; margin-bottom: 10px; }
+.answer-text { color: #253b36; font-size: 21px; line-height: 1.55; }
+.workspace-footer { border-top: 1px solid #dce2dc; margin-top: 40px; padding-top: 16px; font-size: 12px; color: #77847c; }
+@media (max-width: 760px) {
+  .block-container { padding: 1.7rem 1.2rem 2rem; }
+  h1 { font-size: 2.2rem !important; }
+  .report-strip { align-items: flex-start; padding: 14px; }
+  [data-testid="stTabs"] [role="tablist"] { gap: 18px; }
+  [data-testid="stForm"] { padding: 16px; }
+}

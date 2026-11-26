@@ -1,0 +1,11 @@
+{
+  "pdf": "AEL FY26.pdf",
+  "physical_pages": 395,
+  "chunks": 20801,
+  "independently_confirmed_cells_by_method": {
+    "spatial_borderless": 2298,
+    "ruled_table": 4224,
+    "visual_kpi": 9
+  },
+  "active_generation": "d6db6bb353dd4a198a75d6867fdd2e14"
+}

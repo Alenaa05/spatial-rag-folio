@@ -1,0 +1,27 @@
+NEW QUESTIONS AUDIT
+
+20 questions: 20 for each of 1 unique PDFs.
+Questions contain no PDF page hints. Source pages appear only in the answer-key/evidence files.
+Expected values were transcribed from source tables before running the questions.
+No question repeats a source row/value/page combination from the previous 90-question set.
+
+Strict passes: 20; refusals: 0; review flags: 0.
+Refusals are coverage failures, not correct answers. Review flags are not counted as passes.
+The app's active index was not changed. Each PDF was queried using its own existing audit index.
+
+PER REPORT
+Adani Enterprises (AEL): 20 passed, 0 refused, 0 need review.
+
+REVIEW FLAGS
+
+FILES
+all_20_questions.txt: questions only, grouped by company.
+*_questions.txt: one questions-only file per PDF.
+checked_results.html: readable results with separate evidence details.
+questions.json: question set and reference answer keys.
+question_results.json: every actual app result and individual check.
+question_summary.json: per-report totals.
+
+REPRODUCE
+python code/audit_ael.py
+Requires the existing output/full_audit/indexes for the tested PDFs.

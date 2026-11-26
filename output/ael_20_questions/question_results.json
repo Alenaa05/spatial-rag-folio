@@ -1,0 +1,1362 @@
+[
+  {
+    "question": "What was total income in FY2026 in the performance highlights?",
+    "page": 24,
+    "row": "Total Income",
+    "expected": "1,02,943",
+    "unit": "INR crore",
+    "scope": "Performance Highlights",
+    "kind": "visual_kpi",
+    "id": "ael_fy2026-01",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 2.827,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Total Income - 2025-26: ₹1,02,943 crore (scope: Performance Highlights)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 24,
+        "table_id": 42,
+        "table_title": "Performance Highlights",
+        "table_bbox": [
+          53.346399999999996,
+          265.16330000000005,
+          158.15320000000003,
+          299.8433
+        ],
+        "cell_bbox": [
+          55.8172,
+          265.16330000000005,
+          158.15320000000003,
+          289.1633
+        ],
+        "column_page": 24,
+        "column_bbox": [
+          743.6099,
+          31.149400000000014,
+          776.3139,
+          39.149400000000014
+        ],
+        "row": "Total Income",
+        "column": "2025-26",
+        "column_display": "2025-26",
+        "unit": "₹ crore",
+        "extraction_method": "visual_kpi",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "1,02,943"
+  },
+  {
+    "question": "What was EBITDA in FY2026 in the performance highlights?",
+    "page": 24,
+    "row": "EBITDA",
+    "expected": "16,464",
+    "unit": "INR crore",
+    "scope": "Performance Highlights",
+    "kind": "visual_kpi",
+    "id": "ael_fy2026-02",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.878,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "EBITDA - 2025-26: ₹16,464 crore (scope: Performance Highlights)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 24,
+        "table_id": 40,
+        "table_title": "Performance Highlights",
+        "table_bbox": [
+          53.346399999999996,
+          357.7892,
+          138.9052,
+          392.46930000000003
+        ],
+        "cell_bbox": [
+          55.8172,
+          357.7892,
+          138.9052,
+          381.7892
+        ],
+        "column_page": 24,
+        "column_bbox": [
+          743.6099,
+          31.149400000000014,
+          776.3139,
+          39.149400000000014
+        ],
+        "row": "EBITDA",
+        "column": "2025-26",
+        "column_display": "2025-26",
+        "unit": "₹ crore",
+        "extraction_method": "visual_kpi",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "16,464"
+  },
+  {
+    "question": "What was PAT attributable to shareholders in FY2026 in the performance highlights?",
+    "page": 24,
+    "row": "PAT attributable to shareholders",
+    "expected": "9,339",
+    "unit": "INR crore",
+    "scope": "Performance Highlights",
+    "kind": "visual_kpi",
+    "id": "ael_fy2026-03",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.823,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "PAT attributable to shareholders - 2025-26: ₹9,339 crore (scope: Performance Highlights)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 24,
+        "table_id": 41,
+        "table_title": "Performance Highlights",
+        "table_bbox": [
+          229.5463,
+          357.7892,
+          352.6103,
+          392.46930000000003
+        ],
+        "cell_bbox": [
+          232.0171,
+          357.7892,
+          299.48109999999997,
+          381.7892
+        ],
+        "column_page": 24,
+        "column_bbox": [
+          743.6099,
+          31.149400000000014,
+          776.3139,
+          39.149400000000014
+        ],
+        "row": "PAT attributable to shareholders",
+        "column": "2025-26",
+        "column_display": "2025-26",
+        "unit": "₹ crore",
+        "extraction_method": "visual_kpi",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "9,339"
+  },
+  {
+    "question": "What was net worth in FY2026 in the performance highlights?",
+    "page": 24,
+    "row": "Net Worth",
+    "expected": "89,178",
+    "unit": "INR crore",
+    "scope": "Performance Highlights",
+    "kind": "visual_kpi",
+    "id": "ael_fy2026-04",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.99,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Net Worth - 2025-26: ₹89,178 crore (scope: Performance Highlights)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 24,
+        "table_id": 43,
+        "table_title": "Performance Highlights",
+        "table_bbox": [
+          53.346399999999996,
+          450.6239,
+          136.5772,
+          485.3039
+        ],
+        "cell_bbox": [
+          55.8172,
+          450.6239,
+          136.5772,
+          474.6239
+        ],
+        "column_page": 24,
+        "column_bbox": [
+          743.6099,
+          31.149400000000014,
+          776.3139,
+          39.149400000000014
+        ],
+        "row": "Net Worth",
+        "column": "2025-26",
+        "column_display": "2025-26",
+        "unit": "₹ crore",
+        "extraction_method": "visual_kpi",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "89,178"
+  },
+  {
+    "question": "What was net external debt in FY2026 in the performance highlights?",
+    "page": 24,
+    "row": "Net External Debt",
+    "expected": "64,051",
+    "unit": "INR crore",
+    "scope": "Performance Highlights",
+    "kind": "visual_kpi",
+    "id": "ael_fy2026-05",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.601,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Net External Debt - 2025-26: ₹64,051 crore (scope: Performance Highlights)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 24,
+        "table_id": 44,
+        "table_title": "Performance Highlights",
+        "table_bbox": [
+          229.5463,
+          450.6239,
+          314.6011,
+          485.3039
+        ],
+        "cell_bbox": [
+          232.0171,
+          450.6239,
+          314.6011,
+          474.6239
+        ],
+        "column_page": 24,
+        "column_bbox": [
+          743.6099,
+          31.149400000000014,
+          776.3139,
+          39.149400000000014
+        ],
+        "row": "Net External Debt",
+        "column": "2025-26",
+        "column_display": "2025-26",
+        "unit": "₹ crore",
+        "extraction_method": "visual_kpi",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "64,051"
+  },
+  {
+    "question": "What were net fixed assets in FY2026 in the performance highlights?",
+    "page": 24,
+    "row": "Net Fixed Assets",
+    "expected": "1,47,056",
+    "unit": "INR crore",
+    "scope": "Performance Highlights",
+    "kind": "visual_kpi",
+    "id": "ael_fy2026-06",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.637,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Net Fixed Assets - 2025-26: ₹1,47,056 crore (scope: Performance Highlights)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 24,
+        "table_id": 45,
+        "table_title": "Performance Highlights",
+        "table_bbox": [
+          54.026799999999994,
+          544.1672000000001,
+          157.77759999999998,
+          578.8472
+        ],
+        "cell_bbox": [
+          56.4976,
+          544.1672000000001,
+          157.77759999999998,
+          568.1672000000001
+        ],
+        "column_page": 24,
+        "column_bbox": [
+          743.6099,
+          31.149400000000014,
+          776.3139,
+          39.149400000000014
+        ],
+        "row": "Net Fixed Assets",
+        "column": "2025-26",
+        "column_display": "2025-26",
+        "unit": "₹ crore",
+        "extraction_method": "visual_kpi",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "1,47,056"
+  },
+  {
+    "question": "What was renewable energy in electricity mix (%) in FY2026 in the performance highlights?",
+    "page": 24,
+    "row": "Renewable energy in electricity mix",
+    "expected": "19%",
+    "unit": "%",
+    "scope": "Performance Highlights",
+    "kind": "visual_kpi",
+    "id": "ael_fy2026-07",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.697,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Renewable energy in electricity mix - 2025-26: 19% (scope: Performance Highlights)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 24,
+        "table_id": 47,
+        "table_title": "Performance Highlights",
+        "table_bbox": [
+          43.9926,
+          627.2971,
+          189.7608,
+          661.9771000000001
+        ],
+        "cell_bbox": [
+          43.9926,
+          627.2971,
+          92.83260000000001,
+          651.2971
+        ],
+        "column_page": 24,
+        "column_bbox": [
+          743.6099,
+          31.149400000000014,
+          776.3139,
+          39.149400000000014
+        ],
+        "row": "Renewable energy in electricity mix",
+        "column": "2025-26",
+        "column_display": "2025-26",
+        "unit": "%",
+        "extraction_method": "visual_kpi",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "19%"
+  },
+  {
+    "question": "How many trees were planted in FY2026 in the performance highlights?",
+    "page": 24,
+    "row": "Trees Planted",
+    "expected": "4,29,622",
+    "unit": "",
+    "scope": "Performance Highlights",
+    "kind": "visual_kpi",
+    "id": "ael_fy2026-08",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.561,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Trees Planted - 2025-26: 4,29,622 (scope: Performance Highlights)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 24,
+        "table_id": 48,
+        "table_title": "Performance Highlights",
+        "table_bbox": [
+          220.1925,
+          627.2971,
+          324.0405,
+          661.9772
+        ],
+        "cell_bbox": [
+          220.1925,
+          627.2971,
+          324.0405,
+          651.2971
+        ],
+        "column_page": 24,
+        "column_bbox": [
+          743.6099,
+          31.149400000000014,
+          776.3139,
+          39.149400000000014
+        ],
+        "row": "Trees Planted",
+        "column": "2025-26",
+        "column_display": "2025-26",
+        "unit": "",
+        "extraction_method": "visual_kpi",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "4,29,622"
+  },
+  {
+    "question": "What was consolidated property, plant & equipment in FY2026?",
+    "page": 282,
+    "row": "Property, Plant & Equipment",
+    "expected": "79,685.94",
+    "unit": "INR crore",
+    "scope": "consolidated",
+    "kind": "spatial_borderless",
+    "id": "ael_fy2026-09",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.814,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Property, Plant & Equipment - As at As at 2026: 79,685.94 (scope: Consolidated)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 282,
+        "table_id": 934,
+        "table_title": "Consolidated",
+        "table_bbox": [
+          59.53149999999994,
+          117.2482,
+          535.1814999999999,
+          155.4752000000001
+        ],
+        "cell_bbox": [
+          415.4814999999999,
+          148.4752000000001,
+          450.1454999999999,
+          155.4752000000001
+        ],
+        "column_page": 282,
+        "column_bbox": [
+          431.8474999999999,
+          125.64819999999997,
+          450.14549999999997,
+          132.64819999999997
+        ],
+        "row": "Property, Plant & Equipment",
+        "column": "As at As at 2026",
+        "column_display": "As at As at 2026",
+        "unit": "crore",
+        "extraction_method": "spatial_borderless",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "79,685.94"
+  },
+  {
+    "question": "What were consolidated right-of-use assets in FY2026?",
+    "page": 282,
+    "row": "Right-of-Use Assets",
+    "expected": "18,688.10",
+    "unit": "INR crore",
+    "scope": "consolidated",
+    "kind": "spatial_borderless",
+    "id": "ael_fy2026-10",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.913,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Right-of-Use Assets - As at As at 2026: 18,688.10 (scope: Consolidated)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 282,
+        "table_id": 934,
+        "table_title": "Consolidated",
+        "table_bbox": [
+          59.52449999999993,
+          117.2482,
+          535.1814999999999,
+          162.99320000000012
+        ],
+        "cell_bbox": [
+          416.49649999999997,
+          155.99320000000012,
+          450.13849999999996,
+          162.99320000000012
+        ],
+        "column_page": 282,
+        "column_bbox": [
+          431.8474999999999,
+          125.64819999999997,
+          450.14549999999997,
+          132.64819999999997
+        ],
+        "row": "Right-of-Use Assets",
+        "column": "As at As at 2026",
+        "column_display": "As at As at 2026",
+        "unit": "crore",
+        "extraction_method": "spatial_borderless",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "18,688.10"
+  },
+  {
+    "question": "What was consolidated capital work-in-progress in FY2026?",
+    "page": 282,
+    "row": "Capital Work-In-Progress",
+    "expected": "28,815.06",
+    "unit": "INR crore",
+    "scope": "consolidated",
+    "kind": "spatial_borderless",
+    "id": "ael_fy2026-11",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.774,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Capital Work-In-Progress - As at As at 2026: 28,815.06 (scope: Consolidated)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 282,
+        "table_id": 934,
+        "table_title": "Consolidated",
+        "table_bbox": [
+          59.52449999999993,
+          117.2482,
+          535.1814999999999,
+          170.51120000000014
+        ],
+        "cell_bbox": [
+          416.12549999999993,
+          163.51120000000014,
+          450.1384999999999,
+          170.51120000000014
+        ],
+        "column_page": 282,
+        "column_bbox": [
+          431.8474999999999,
+          125.64819999999997,
+          450.14549999999997,
+          132.64819999999997
+        ],
+        "row": "Capital Work-In-Progress",
+        "column": "As at As at 2026",
+        "column_display": "As at As at 2026",
+        "unit": "crore",
+        "extraction_method": "spatial_borderless",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "28,815.06"
+  },
+  {
+    "question": "What were consolidated investment properties in FY2026?",
+    "page": 282,
+    "row": "Investment Properties",
+    "expected": "284.05",
+    "unit": "INR crore",
+    "scope": "consolidated",
+    "kind": "spatial_borderless",
+    "id": "ael_fy2026-12",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 2.006,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Investment Properties - As at As at 2026: 284.05 (scope: Consolidated)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 282,
+        "table_id": 934,
+        "table_title": "Consolidated",
+        "table_bbox": [
+          59.51749999999993,
+          117.2482,
+          535.1814999999999,
+          178.02920000000017
+        ],
+        "cell_bbox": [
+          425.6314999999999,
+          171.02920000000017,
+          450.1384999999999,
+          178.02920000000017
+        ],
+        "column_page": 282,
+        "column_bbox": [
+          431.8474999999999,
+          125.64819999999997,
+          450.14549999999997,
+          132.64819999999997
+        ],
+        "row": "Investment Properties",
+        "column": "As at As at 2026",
+        "column_display": "As at As at 2026",
+        "unit": "crore",
+        "extraction_method": "spatial_borderless",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "284.05"
+  },
+  {
+    "question": "What was consolidated goodwill in FY2026?",
+    "page": 282,
+    "row": "Goodwill",
+    "expected": "898.81",
+    "unit": "INR crore",
+    "scope": "consolidated",
+    "kind": "spatial_borderless",
+    "id": "ael_fy2026-13",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.853,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Goodwill - As at As at 2026: 898.81 (scope: Consolidated)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 282,
+        "table_id": 934,
+        "table_title": "Consolidated",
+        "table_bbox": [
+          59.517499999999814,
+          117.2482,
+          535.1814999999999,
+          185.5472000000002
+        ],
+        "cell_bbox": [
+          426.1144999999998,
+          178.5472000000002,
+          450.13149999999985,
+          185.5472000000002
+        ],
+        "column_page": 282,
+        "column_bbox": [
+          431.8474999999999,
+          125.64819999999997,
+          450.14549999999997,
+          132.64819999999997
+        ],
+        "row": "Goodwill",
+        "column": "As at As at 2026",
+        "column_display": "As at As at 2026",
+        "unit": "crore",
+        "extraction_method": "spatial_borderless",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "898.81"
+  },
+  {
+    "question": "What were consolidated other intangible assets in FY2026?",
+    "page": 282,
+    "row": "Other Intangible Assets",
+    "expected": "15,616.91",
+    "unit": "INR crore",
+    "scope": "consolidated",
+    "kind": "spatial_borderless",
+    "id": "ael_fy2026-14",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.966,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Other Intangible Assets - As at As at 2026: 15,616.91 (scope: Consolidated)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 282,
+        "table_id": 934,
+        "table_title": "Consolidated",
+        "table_bbox": [
+          59.517499999999814,
+          117.2482,
+          535.1814999999999,
+          193.06520000000023
+        ],
+        "cell_bbox": [
+          418.8834999999998,
+          186.06520000000023,
+          450.13149999999985,
+          193.06520000000023
+        ],
+        "column_page": 282,
+        "column_bbox": [
+          431.8474999999999,
+          125.64819999999997,
+          450.14549999999997,
+          132.64819999999997
+        ],
+        "row": "Other Intangible Assets",
+        "column": "As at As at 2026",
+        "column_display": "As at As at 2026",
+        "unit": "crore",
+        "extraction_method": "spatial_borderless",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "15,616.91"
+  },
+  {
+    "question": "What was consolidated revenue from operations in FY2026?",
+    "page": 282,
+    "row": "Revenue from Operations",
+    "expected": "1,00,468.61",
+    "unit": "INR crore",
+    "scope": "consolidated",
+    "kind": "spatial_borderless",
+    "id": "ael_fy2026-15",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.78,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Revenue from Operations - year ended For the year ended 2026: 1,00,468.61 (scope: Consolidated)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 282,
+        "table_id": 935,
+        "table_title": "Consolidated",
+        "table_bbox": [
+          671.8221000000001,
+          118.73559999999998,
+          1144.6371000000001,
+          180.38559999999984
+        ],
+        "cell_bbox": [
+          1005.5871000000001,
+          171.38559999999984,
+          1056.7701000000002,
+          180.38559999999984
+        ],
+        "column_page": 282,
+        "column_bbox": [
+          1033.2351,
+          130.73259999999993,
+          1056.7611,
+          139.73259999999993
+        ],
+        "row": "Revenue from Operations",
+        "column": "year ended For the year ended 2026",
+        "column_display": "year ended For the year ended 2026",
+        "unit": "crore",
+        "extraction_method": "spatial_borderless",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "1,00,468.61"
+  },
+  {
+    "question": "What was consolidated other income in FY2026?",
+    "page": 282,
+    "row": "Other Income",
+    "expected": "2,474.63",
+    "unit": "INR crore",
+    "scope": "consolidated",
+    "kind": "spatial_borderless",
+    "id": "ael_fy2026-16",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.898,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Other Income - year ended For the year ended 2026: 2,474.63 (scope: Consolidated)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 282,
+        "table_id": 935,
+        "table_title": "Consolidated",
+        "table_bbox": [
+          671.8311000000002,
+          118.73559999999998,
+          1144.6371000000001,
+          193.9395999999998
+        ],
+        "cell_bbox": [
+          1019.1321000000003,
+          184.9395999999998,
+          1056.7791000000002,
+          193.9395999999998
+        ],
+        "column_page": 282,
+        "column_bbox": [
+          1033.2351,
+          130.73259999999993,
+          1056.7611,
+          139.73259999999993
+        ],
+        "row": "Other Income",
+        "column": "year ended For the year ended 2026",
+        "column_display": "year ended For the year ended 2026",
+        "unit": "crore",
+        "extraction_method": "spatial_borderless",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "2,474.63"
+  },
+  {
+    "question": "What was consolidated cost of materials consumed in FY2026?",
+    "page": 282,
+    "row": "Cost of Materials Consumed",
+    "expected": "27,778.49",
+    "unit": "INR crore",
+    "scope": "consolidated",
+    "kind": "spatial_borderless",
+    "id": "ael_fy2026-17",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 1.683,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Cost of Materials Consumed - year ended For the year ended 2026: 27,778.49 (scope: Consolidated)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 282,
+        "table_id": 935,
+        "table_title": "Consolidated",
+        "table_bbox": [
+          671.8401000000001,
+          118.73559999999998,
+          1144.6371000000001,
+          234.60159999999973
+        ],
+        "cell_bbox": [
+          1014.8751000000001,
+          225.60159999999973,
+          1056.7881000000002,
+          234.60159999999973
+        ],
+        "column_page": 282,
+        "column_bbox": [
+          1033.2351,
+          130.73259999999993,
+          1056.7611,
+          139.73259999999993
+        ],
+        "row": "Cost of Materials Consumed",
+        "column": "year ended For the year ended 2026",
+        "column_display": "year ended For the year ended 2026",
+        "unit": "crore",
+        "extraction_method": "spatial_borderless",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "27,778.49"
+  },
+  {
+    "question": "What was consolidated employee benefits expense in FY2026?",
+    "page": 282,
+    "row": "Employee Benefits Expense",
+    "expected": "3,658.00",
+    "unit": "INR crore",
+    "scope": "consolidated",
+    "kind": "spatial_borderless",
+    "id": "ael_fy2026-18",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 2.073,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Employee Benefits Expense - year ended For the year ended 2026: 3,658.00 (scope: Consolidated)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 282,
+        "table_id": 935,
+        "table_title": "Consolidated",
+        "table_bbox": [
+          671.8671000000002,
+          118.73559999999998,
+          1144.6371000000001,
+          287.2605999999996
+        ],
+        "cell_bbox": [
+          1017.0621000000002,
+          278.2605999999996,
+          1056.8151,
+          287.2605999999996
+        ],
+        "column_page": 282,
+        "column_bbox": [
+          1033.2351,
+          130.73259999999993,
+          1056.7611,
+          139.73259999999993
+        ],
+        "row": "Employee Benefits Expense",
+        "column": "year ended For the year ended 2026",
+        "column_display": "year ended For the year ended 2026",
+        "unit": "crore",
+        "extraction_method": "spatial_borderless",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "3,658.00"
+  },
+  {
+    "question": "What were consolidated finance costs in FY2026?",
+    "page": 282,
+    "row": "Finance Costs",
+    "expected": "6,019.12",
+    "unit": "INR crore",
+    "scope": "consolidated",
+    "kind": "spatial_borderless",
+    "id": "ael_fy2026-19",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 2.145,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Finance Costs - year ended For the year ended 2026: 6,019.12 (scope: Consolidated)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 282,
+        "table_id": 935,
+        "table_title": "Consolidated",
+        "table_bbox": [
+          671.8761000000002,
+          118.73559999999998,
+          1144.6371000000001,
+          300.8145999999996
+        ],
+        "cell_bbox": [
+          1020.6981000000002,
+          291.8145999999996,
+          1056.8241,
+          300.8145999999996
+        ],
+        "column_page": 282,
+        "column_bbox": [
+          1033.2351,
+          130.73259999999993,
+          1056.7611,
+          139.73259999999993
+        ],
+        "row": "Finance Costs",
+        "column": "year ended For the year ended 2026",
+        "column_display": "year ended For the year ended 2026",
+        "unit": "crore",
+        "extraction_method": "spatial_borderless",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "6,019.12"
+  },
+  {
+    "question": "What were consolidated operating and other expenses in FY2026?",
+    "page": 282,
+    "row": "Operating and Other Expenses",
+    "expected": "28,712.67",
+    "unit": "INR crore",
+    "scope": "consolidated",
+    "kind": "spatial_borderless",
+    "id": "ael_fy2026-20",
+    "company": "Adani Enterprises (AEL)",
+    "pdf": "AEL FY26.pdf",
+    "year": "2026",
+    "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b",
+    "generation": "c8607949784344879a40ce9ee11f9285",
+    "seconds": 2.126,
+    "outcome": "PASS",
+    "result": {
+      "agent": "VerifierAgent",
+      "status": "VERIFIED",
+      "answer": "Operating and Other Expenses - year ended For the year ended 2026: 28,712.67 (scope: Consolidated)",
+      "confidence": 0.98,
+      "cross_parser_confirmed": true,
+      "citation": {
+        "doc": "AEL FY26.pdf",
+        "page": 282,
+        "table_id": 935,
+        "table_title": "Consolidated",
+        "table_bbox": [
+          671.8851000000002,
+          118.73559999999998,
+          1144.6371000000001,
+          327.92259999999953
+        ],
+        "cell_bbox": [
+          1016.1711000000001,
+          318.92259999999953,
+          1056.8331,
+          327.92259999999953
+        ],
+        "column_page": 282,
+        "column_bbox": [
+          1033.2351,
+          130.73259999999993,
+          1056.7611,
+          139.73259999999993
+        ],
+        "row": "Operating and Other Expenses",
+        "column": "year ended For the year ended 2026",
+        "column_display": "year ended For the year ended 2026",
+        "unit": "crore",
+        "extraction_method": "spatial_borderless",
+        "source_path": "C:\\Users\\jayen\\Downloads\\files (6)\\spatial_rag_project_code\\data\\uploads\\b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b\\AEL FY26.pdf",
+        "source_sha256": "b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b"
+      }
+    },
+    "checks": {
+      "verified": true,
+      "value": true,
+      "document": true,
+      "row": true,
+      "period": true,
+      "unit": true,
+      "independent_parser": true,
+      "source_hash": true,
+      "reference_page": true
+    },
+    "retrieved_value": "28,712.67"
+  }
+]

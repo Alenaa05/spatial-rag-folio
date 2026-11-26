@@ -1,0 +1,23 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Machine-specific & runtime-generated indexes (contain local paths & hashes)
+output/indexes/
+output/index_manifest.json
+output/build_trace.json
+output/full_audit/
+output/single_report_checks.json
+output/table_reference/*.zip
+output/table_reference/*.sqlite
+
+# User-uploaded PDFs at runtime? Keep data/uploads/b4ef1367a9e047ea4f6bd070525f4d36537a1d38f8d1516863d4f29898f5cd5b (AEL FY26) tracked, ignore temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
